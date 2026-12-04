@@ -1875,7 +1875,7 @@ importers:
     dependencies:
       cross-spawn:
         specifier: ^7.0.6
-        version: 7.0.6
+        version: 7.1.2
       zod:
         specifier: 4.3.6
         version: 4.3.6
@@ -1954,7 +1954,7 @@ importers:
     dependencies:
       cross-spawn:
         specifier: ^7.0.6
-        version: 7.0.6
+        version: 7.1.2
     devDependencies:
       '@osmodeck/tsconfig':
         specifier: workspace:*
@@ -8770,8 +8770,8 @@ packages:
     engines: {node: '>=20'}
     hasBin: true
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   css-tree@3.2.1:
@@ -12702,7 +12702,7 @@ snapshots:
       '@earendil-works/pi-tui': 0.84.0
       '@silvia-odwyer/photon-node': 0.3.4
       chalk: 5.6.2
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       diff: 8.0.4
       glob: 13.0.6
       grok-mermaid: 0.2.2
@@ -13363,7 +13363,7 @@ snapshots:
 
   '@malept/cross-spawn-promise@2.0.0':
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
 
   '@malept/flatpak-bundler@0.4.0':
     dependencies:
@@ -13441,7 +13441,7 @@ snapshots:
       ajv-formats: 3.0.1(ajv@8.20.0)
       content-type: 1.0.5
       cors: 2.8.6
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       eventsource: 3.0.7
       eventsource-parser: 3.1.0
       express: 5.2.1
@@ -16146,7 +16146,7 @@ snapshots:
       '@types/debug': 4.1.13
       builder-util-runtime: 9.7.0
       chalk: 4.1.2
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       debug: 4.4.3
       fs-extra: 10.1.0
       http-proxy-agent: 7.0.2
@@ -16352,9 +16352,9 @@ snapshots:
   cross-env@10.1.0:
     dependencies:
       '@epic-web/invariant': 1.0.0
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -16654,7 +16654,7 @@ snapshots:
 
   dotenv-cli@11.0.0:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       dotenv: 17.4.1
       dotenv-expand: 12.0.3
       minimist: 1.2.8
@@ -17043,7 +17043,7 @@ snapshots:
 
   foreground-child@3.3.1:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       signal-exit: 4.1.0
 
   form-data@4.0.6:
